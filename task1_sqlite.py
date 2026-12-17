@@ -22,7 +22,7 @@ for book in books:
     title=book.get("title","don't know")
     author_list=book.get("author_name",["don,t know"])
     author=author_list[0]
-    year=book.get("first_published_year",0)
+    year=book.get("first_publish_year",0)
     cursor.execute("INSERT INTO books VALUES (?,?,?)",(title,author,year))
 #save
 conn.commit()
